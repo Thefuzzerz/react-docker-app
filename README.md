@@ -29,6 +29,51 @@ Helpful hints
 * Github Actions will somehow need to get authentication and authorization to AWS to publish to the ECR - consider OIDC
 * IAC (Infrastructure as Code) is not required for this, but will be helpful in future steps. There are many tools to do this
 
+## Phase Four: Run Your Image On AWS
+
+Using an AWS service of your choice, build and run your Web Application on AWS.
+
+Provide a URL by which I can securely access this Web Application
+
+* IAC is highlly recommended here
+
+## Phase Five: Build an API
+
+Build an API with the tool selection of your choice. This API should expose a secure endpoint called /hello and return "Hello World!"
+
+Ensure it is deployed in an automated manner
+
+## Phase 6: Run Your API in AWS
+
+Using an AWS service of your choice, build and run your Web Application on AWS.
+
+## Phase 7: Fetch Data From API
+
+Update your Web Application such that the "Hello World!" being displayed is retrieved from your API endpoint.
+
+## Phase 8: Build a Datastore
+
+Using a datastore technology of your choice, create a datastore that holds "messages", with an expecation of messageID and message. Your first message should be "Hello World!"
+
+See Phase 10 for additional requirements for datastore selection
+
+## Phase 9: Consume This Data
+
+Update your API so that when someone hits GET /hello it queries the database and returns "Hello World!"
+
+## Phase 11: Update your database
+
+Update your datastore and add a messageCategory to your message. Create a few messages with differen message categories
+
+## Phase 10: Add a more complex endpoint
+
+Update your Web Application and API such that A user would have the ability to see all the messages in a specific message category
+
+
+
+
+
+
 
 
 
