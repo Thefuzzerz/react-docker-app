@@ -41,6 +41,10 @@ Provide a URL by which I can securely access this Web Application
 
 Build an API with the tool selection of your choice. This API should expose a secure endpoint called /hello and return "Hello World!"
 
+You can go with either native AWS tools or non-native AWS tools ex.
+* API Gateway with Lambda
+* nodejs with Docker deployed with some compute servce
+
 Ensure it is deployed in an automated manner
 
 ## Phase 6: Run Your API in AWS
