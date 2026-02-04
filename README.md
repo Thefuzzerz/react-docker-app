@@ -1,2 +1,38 @@
-# devops-learning
-DevOps Learning Repository
+# DevOps Learning Repository
+
+## Phase One: Application Dockerization
+
+Create a Web Application using a framework of your choice in a new folder called /apps. For now simply have this application display "Hello World!"
+
+Run it locally on Port 3000
+
+After the application is built setup docker on your machine in any way you see fit.
+
+Write a dockerfile in the root of the repository that builds a docker image with your application.
+
+Run this docker image locally using docker.
+
+Commit your application with the source code and docker file to this repository.
+
+## Phase Two: Introduction to AWS
+
+In AWS, Create and Configure an ECR (Elastic Container Registry) to hold published Images.
+
+You should be able then to pull the image from ECR remotely
+
+## Phase Three: Publish your Image with Github Actions
+
+Using Github Actions, create a workflow that on a pull request merge to the main branch will build your docker image and publish it to your ECR in AWS. 
+
+Helpful hints
+
+* Github Actions will somehow need to get authentication and authorization to AWS to publish to the ECR - consider OIDC
+* IAC (Infrastructure as Code) is not required for this, but will be helpful in future steps. There are many tools to do this
+
+
+
+
+
+
+
+
