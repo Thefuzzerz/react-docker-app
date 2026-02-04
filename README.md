@@ -45,7 +45,7 @@ Ensure it is deployed in an automated manner
 
 ## Phase 6: Run Your API in AWS
 
-Using an AWS service of your choice, build and run your Web Application on AWS.
+Using an AWS service of your choice, build and run your API on AWS.
 
 ## Phase 7: Fetch Data From API
 
