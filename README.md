@@ -6,7 +6,7 @@ Create a Web Application using a framework of your choice in a new folder called
 
 Run it locally on Port 3000
 
-After the application is built setup docker on your machine in any way you see fit.
+After the application is built, setup docker on your machine in any way you see fit.
 
 Write a dockerfile in the root of the repository that builds a docker image with your application.
 
@@ -18,7 +18,7 @@ Commit your application with the source code and docker file to this repository.
 
 In AWS, Create and Configure an ECR (Elastic Container Registry) to hold published Images.
 
-You should be able then to pull the image from ECR remotely
+You should then be able to authenticate to AWS and push/pull the image from and to the remote ECR source
 
 ## Phase Three: Publish your Image with Github Actions
 
